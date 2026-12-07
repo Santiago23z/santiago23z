@@ -33,4 +33,3 @@ fast, but every change goes through tests and code review.
 
 📧 santizapataalvares@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/santiago-zapata-alvarez-b3625528a)
 
-Open to freelance projects and remote roles.
